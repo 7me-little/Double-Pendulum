@@ -1,5 +1,5 @@
 AI generated:
-# Double Pendulum Simulation 🎯
+# Double Pendulum Simulation (In Progress) 🎯
 
 A **double pendulum** simulation written in Python, using
 **Hamiltonian mechanics** and **matplotlib's animation** framework.
